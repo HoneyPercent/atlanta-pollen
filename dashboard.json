@@ -1,20 +1,24 @@
 {
   "_meta": {
-    "generated_at": "2026-12-02T09:12:26.562869-05:00",
-    "data_status": "awaiting_observation",
+    "generated_at": "2026-12-02T10:57:24.874406-05:00",
+    "data_status": "observation_posted",
     "stale_hours": 0
   },
   "today": {
     "date": "2026-12-02",
     "doy": 336,
     "is_weekend": false,
-    "observation": null,
-    "observation_status": "not_posted",
-    "forecast": {
+    "observation": {
       "count": 2,
       "severity": "low",
-      "data_source": "prior_prediction",
-      "explanation": "With 50°F, winds up to 6 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and yesterday's rain. Working against that: time of year, the 5-day peak."
+      "contributors": ""
+    },
+    "observation_status": "posted",
+    "forecast": {
+      "count": 3,
+      "severity": "low",
+      "data_source": "observation",
+      "explanation": "With 50°F, winds up to 6 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and warm and calm conditions. Working against that: time of year, the 5-day peak. The actual count came in 33% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
       "doy": 336,
@@ -30,22 +34,22 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 63.5,
+      "temp_max": 64.0,
       "temp_min": 37.9,
-      "temp_mean": 49.8,
+      "temp_mean": 50.0,
       "precipitation": 0.0,
-      "wind_max": 5.7,
-      "solar_radiation": 12.49,
-      "regime": "cool"
+      "wind_max": 6.0,
+      "solar_radiation": 12.79,
+      "regime": "warm_calm"
     }
   },
   "tomorrow": {
     "date": "2026-12-03",
     "doy": 337,
     "forecast": {
-      "count": 1,
+      "count": 2,
       "severity": "low",
-      "explanation": "With 52°F, winds up to 9 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and warm and calm conditions. Working against that: time of year, yesterday's count."
+      "explanation": "With 52°F, winds up to 9 mph, no rain. Key factors pushing counts up: yesterday being warm and calm, late-season warmth and how far into the season we are. Working against that: time of year, yesterday's count."
     },
     "climatology": {
       "doy": 337,
@@ -65,7 +69,7 @@
   "season": {
     "as_of_date": "2026-12-02",
     "as_of_doy": 336,
-    "cumulative_burden": 74309,
+    "cumulative_burden": 74311,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11591.4,
@@ -98,7 +102,7 @@
       },
       {
         "year": 2021,
-        "similarity": 0.958,
+        "similarity": 0.959,
         "remaining_extreme_days": 0,
         "last_extreme_doy": 181,
         "total_season_burden": 77527
@@ -392,9 +396,9 @@
     },
     {
       "date": "2026-12-02",
-      "count": null,
-      "severity": null,
-      "predicted": 2
+      "count": 2,
+      "severity": "low",
+      "predicted": 3
     }
   ],
   "current_year_scurve": [
@@ -1348,7 +1352,7 @@
     ],
     [
       336,
-      74309
+      74311
     ]
   ]
 }
