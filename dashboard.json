@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-03T13:31:55.648594-05:00",
+    "generated_at": "2026-12-03T15:25:55.927888-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -15,10 +15,10 @@
     },
     "observation_status": "posted",
     "forecast": {
-      "count": 3,
+      "count": 2,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 53°F, winds up to 9 mph, no rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and late-season warmth. Working against that: time of year, yesterday's count. The actual count came in 67% lower than predicted — possibly localized rain or wind patterns."
+      "explanation": "With 54°F, winds up to 8 mph, no rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and late-season warmth. Working against that: time of year, yesterday's count. The actual count came in 50% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
       "doy": 337,
@@ -34,12 +34,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 62.8,
+      "temp_max": 63.5,
       "temp_min": 42.8,
-      "temp_mean": 53.4,
+      "temp_mean": 54.0,
       "precipitation": 0.0,
-      "wind_max": 8.6,
-      "solar_radiation": 8.23,
+      "wind_max": 8.3,
+      "solar_radiation": 6.49,
       "regime": "warm_calm"
     }
   },
@@ -49,7 +49,7 @@
     "forecast": {
       "count": 1,
       "severity": "low",
-      "explanation": "With 60°F, winds up to 9 mph, no rain. Key factors pushing counts up: yesterday being warm and calm, how far into the season we are and the warming trend. Working against that: time of year, yesterday's count."
+      "explanation": "With 61°F, winds up to 10 mph, 0.1\" of rain. Key factors pushing counts up: yesterday being warm and calm, how far into the season we are and the warming trend. Working against that: time of year, yesterday's count."
     },
     "climatology": {
       "doy": 338,
@@ -58,21 +58,21 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 66.0,
-      "temp_min": 54.7,
-      "temp_mean": 59.7,
-      "precipitation": 0.0,
-      "wind_max": 9.3,
-      "regime": "warm_calm"
+      "temp_max": 66.9,
+      "temp_min": 55.9,
+      "temp_mean": 61.3,
+      "precipitation": 0.126,
+      "wind_max": 10.4,
+      "regime": "drizzle"
     }
   },
   "season": {
     "as_of_date": "2026-12-03",
     "as_of_doy": 337,
-    "cumulative_burden": 74312,
+    "cumulative_burden": 74313,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
-    "gdd_cumulative": 11593.2,
+    "gdd_cumulative": 11596.6,
     "season_progress_pct": 100.0,
     "remaining_extreme_days": {
       "weighted_avg": 0.0,
@@ -398,7 +398,7 @@
       "date": "2026-12-03",
       "count": 1,
       "severity": "low",
-      "predicted": 3
+      "predicted": 2
     }
   ],
   "current_year_scurve": [
@@ -1356,7 +1356,7 @@
     ],
     [
       337,
-      74312
+      74313
     ]
   ]
 }
