@@ -1,27 +1,27 @@
 {
   "_meta": {
-    "generated_at": "2026-12-03T15:25:55.927888-05:00",
+    "generated_at": "2026-12-04T14:42:40.085846-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
   "today": {
-    "date": "2026-12-03",
-    "doy": 337,
+    "date": "2026-12-04",
+    "doy": 338,
     "is_weekend": false,
     "observation": {
-      "count": 1,
+      "count": 2,
       "severity": "low",
-      "contributors": "PINE, BIRCH, JUNIPER"
+      "contributors": "JUNIPER, BIRCH, PINE"
     },
     "observation_status": "posted",
     "forecast": {
-      "count": 2,
+      "count": 3,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 54°F, winds up to 8 mph, no rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and late-season warmth. Working against that: time of year, yesterday's count. The actual count came in 50% lower than predicted — possibly localized rain or wind patterns."
+      "explanation": "With 62°F, winds up to 16 mph, 1.7\" of rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and wind speed. Working against that: time of year, yesterday's count. The actual count came in 33% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
-      "doy": 337,
+      "doy": 338,
       "n_years": 0,
       "mean": 0,
       "median": 0,
@@ -34,45 +34,45 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 63.5,
-      "temp_min": 42.8,
-      "temp_mean": 54.0,
-      "precipitation": 0.0,
-      "wind_max": 8.3,
-      "solar_radiation": 6.49,
-      "regime": "warm_calm"
+      "temp_max": 65.7,
+      "temp_min": 58.3,
+      "temp_mean": 61.5,
+      "precipitation": 1.732,
+      "wind_max": 16.3,
+      "solar_radiation": 1.81,
+      "regime": "rainy"
     }
   },
   "tomorrow": {
-    "date": "2026-12-04",
-    "doy": 338,
+    "date": "2026-12-05",
+    "doy": 339,
     "forecast": {
-      "count": 1,
+      "count": 0,
       "severity": "low",
-      "explanation": "With 61°F, winds up to 10 mph, 0.1\" of rain. Key factors pushing counts up: yesterday being warm and calm, how far into the season we are and the warming trend. Working against that: time of year, yesterday's count."
+      "explanation": "With 67°F, winds up to 9 mph, 0.2\" of rain. Key factors pushing counts up: how far into the season we are, recent rainfall and unusually warm temperatures. Working against that: yesterday's rain, time of year."
     },
     "climatology": {
-      "doy": 338,
+      "doy": 339,
       "median": 0,
       "p75": 0,
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 66.9,
-      "temp_min": 55.9,
-      "temp_mean": 61.3,
-      "precipitation": 0.126,
-      "wind_max": 10.4,
+      "temp_max": 71.1,
+      "temp_min": 62.1,
+      "temp_mean": 66.9,
+      "precipitation": 0.185,
+      "wind_max": 9.0,
       "regime": "drizzle"
     }
   },
   "season": {
-    "as_of_date": "2026-12-03",
-    "as_of_doy": 337,
-    "cumulative_burden": 74313,
+    "as_of_date": "2026-12-04",
+    "as_of_doy": 338,
+    "cumulative_burden": 74315,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
-    "gdd_cumulative": 11596.6,
+    "gdd_cumulative": 11600.6,
     "season_progress_pct": 100.0,
     "remaining_extreme_days": {
       "weighted_avg": 0.0,
@@ -130,12 +130,6 @@
     }
   },
   "recent_history": [
-    {
-      "date": "2026-10-06",
-      "count": null,
-      "severity": null,
-      "predicted": null
-    },
     {
       "date": "2026-10-07",
       "count": null,
@@ -399,6 +393,12 @@
       "count": 1,
       "severity": "low",
       "predicted": 2
+    },
+    {
+      "date": "2026-12-04",
+      "count": 2,
+      "severity": "low",
+      "predicted": 3
     }
   ],
   "current_year_scurve": [
@@ -1357,6 +1357,10 @@
     [
       337,
       74313
+    ],
+    [
+      338,
+      74315
     ]
   ]
 }
