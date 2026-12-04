@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-04T14:42:40.085846-05:00",
+    "generated_at": "2026-12-04T18:35:03.234165-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -18,7 +18,7 @@
       "count": 3,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 62°F, winds up to 16 mph, 1.7\" of rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and wind speed. Working against that: time of year, yesterday's count. The actual count came in 33% lower than predicted — possibly localized rain or wind patterns."
+      "explanation": "With 62°F, winds up to 12 mph, 0.7\" of rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and the warming trend. Working against that: time of year, yesterday's count. The actual count came in 33% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
       "doy": 338,
@@ -34,12 +34,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 65.7,
+      "temp_max": 65.3,
       "temp_min": 58.3,
       "temp_mean": 61.5,
-      "precipitation": 1.732,
-      "wind_max": 16.3,
-      "solar_radiation": 1.81,
+      "precipitation": 0.654,
+      "wind_max": 12.2,
+      "solar_radiation": 3.09,
       "regime": "rainy"
     }
   },
@@ -49,7 +49,7 @@
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 67°F, winds up to 9 mph, 0.2\" of rain. Key factors pushing counts up: how far into the season we are, recent rainfall and unusually warm temperatures. Working against that: yesterday's rain, time of year."
+      "explanation": "With 66°F, winds up to 10 mph, 0.1\" of rain. Key factors pushing counts up: how far into the season we are, unusually warm temperatures and the overnight low. Working against that: time of year, yesterday's count."
     },
     "climatology": {
       "doy": 339,
@@ -58,21 +58,21 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 71.1,
-      "temp_min": 62.1,
-      "temp_mean": 66.9,
-      "precipitation": 0.185,
-      "wind_max": 9.0,
+      "temp_max": 72.0,
+      "temp_min": 60.8,
+      "temp_mean": 66.2,
+      "precipitation": 0.087,
+      "wind_max": 9.9,
       "regime": "drizzle"
     }
   },
   "season": {
     "as_of_date": "2026-12-04",
     "as_of_doy": 338,
-    "cumulative_burden": 74315,
+    "cumulative_burden": 74317,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
-    "gdd_cumulative": 11600.6,
+    "gdd_cumulative": 11612.1,
     "season_progress_pct": 100.0,
     "remaining_extreme_days": {
       "weighted_avg": 0.0,
@@ -1360,7 +1360,7 @@
     ],
     [
       338,
-      74315
+      74317
     ]
   ]
 }
