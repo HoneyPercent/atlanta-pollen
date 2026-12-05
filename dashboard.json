@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-04T18:35:03.234165-05:00",
+    "generated_at": "2026-12-04T21:16:51.680482-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -18,7 +18,7 @@
       "count": 3,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 62°F, winds up to 12 mph, 0.7\" of rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and the warming trend. Working against that: time of year, yesterday's count. The actual count came in 33% lower than predicted — possibly localized rain or wind patterns."
+      "explanation": "With 62°F, winds up to 12 mph, 0.6\" of rain. Key factors pushing counts up: yesterday being warm and calm, accumulated heat and the warming trend. Working against that: time of year, yesterday's count. The actual count came in 33% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
       "doy": 338,
@@ -36,8 +36,8 @@
     "weather": {
       "temp_max": 65.3,
       "temp_min": 58.3,
-      "temp_mean": 61.5,
-      "precipitation": 0.654,
+      "temp_mean": 61.7,
+      "precipitation": 0.61,
       "wind_max": 12.2,
       "solar_radiation": 3.09,
       "regime": "rainy"
@@ -49,7 +49,7 @@
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 66°F, winds up to 10 mph, 0.1\" of rain. Key factors pushing counts up: how far into the season we are, unusually warm temperatures and the overnight low. Working against that: time of year, yesterday's count."
+      "explanation": "With 67°F, winds up to 8 mph, no rain. Key factors pushing counts up: how far into the season we are, unusually warm temperatures and the overnight low. Working against that: time of year, yesterday's count."
     },
     "climatology": {
       "doy": 339,
@@ -59,20 +59,20 @@
     },
     "weather_forecast": {
       "temp_max": 72.0,
-      "temp_min": 60.8,
-      "temp_mean": 66.2,
-      "precipitation": 0.087,
-      "wind_max": 9.9,
-      "regime": "drizzle"
+      "temp_min": 62.1,
+      "temp_mean": 66.7,
+      "precipitation": 0.0,
+      "wind_max": 8.2,
+      "regime": "hot_calm"
     }
   },
   "season": {
     "as_of_date": "2026-12-04",
     "as_of_doy": 338,
-    "cumulative_burden": 74317,
+    "cumulative_burden": 74319,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
-    "gdd_cumulative": 11612.1,
+    "gdd_cumulative": 11623.6,
     "season_progress_pct": 100.0,
     "remaining_extreme_days": {
       "weighted_avg": 0.0,
@@ -1360,7 +1360,7 @@
     ],
     [
       338,
-      74317
+      74319
     ]
   ]
 }
