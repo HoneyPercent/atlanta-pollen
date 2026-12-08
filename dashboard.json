@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-08T00:28:56.555480-05:00",
+    "generated_at": "2026-12-08T01:39:38.158192-05:00",
     "data_status": "awaiting_observation",
     "stale_hours": 0
   },
@@ -14,7 +14,7 @@
       "count": 2,
       "severity": "low",
       "data_source": "prior_prediction",
-      "explanation": "With 48°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and breezy and accumulated heat. Working against that: time of year, the 5-day peak."
+      "explanation": "With 47°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and breezy and accumulated heat. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 342,
@@ -30,12 +30,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 55.4,
-      "temp_min": 42.3,
-      "temp_mean": 47.5,
+      "temp_max": 55.6,
+      "temp_min": 42.1,
+      "temp_mean": 47.3,
       "precipitation": 0.0,
-      "wind_max": 10.3,
-      "solar_radiation": 12.03,
+      "wind_max": 10.1,
+      "solar_radiation": 12.21,
       "regime": "cool"
     }
   },
@@ -45,7 +45,7 @@
     "forecast": {
       "count": 1,
       "severity": "low",
-      "explanation": "With 48°F, winds up to 8 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: time of year, the 5-day peak."
+      "explanation": "With 48°F, winds up to 7 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 343,
@@ -54,11 +54,11 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 53.1,
+      "temp_max": 53.2,
       "temp_min": 42.4,
-      "temp_mean": 47.7,
-      "precipitation": 0.061,
-      "wind_max": 7.5,
+      "temp_mean": 48.2,
+      "precipitation": 0.07,
+      "wind_max": 7.3,
       "regime": "drizzle"
     }
   },
