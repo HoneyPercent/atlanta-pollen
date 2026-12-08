@@ -1,20 +1,24 @@
 {
   "_meta": {
-    "generated_at": "2026-12-08T01:39:38.158192-05:00",
-    "data_status": "awaiting_observation",
+    "generated_at": "2026-12-08T17:23:16.457177-05:00",
+    "data_status": "observation_posted",
     "stale_hours": 0
   },
   "today": {
     "date": "2026-12-08",
     "doy": 342,
     "is_weekend": false,
-    "observation": null,
-    "observation_status": "not_posted",
+    "observation": {
+      "count": 2,
+      "severity": "low",
+      "contributors": "MAPLE"
+    },
+    "observation_status": "posted",
     "forecast": {
       "count": 2,
       "severity": "low",
-      "data_source": "prior_prediction",
-      "explanation": "With 47°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and breezy and accumulated heat. Working against that: time of year, the 5-day peak."
+      "data_source": "observation",
+      "explanation": "With 50°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and breezy and accumulated heat. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 342,
@@ -30,12 +34,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 55.6,
-      "temp_min": 42.1,
-      "temp_mean": 47.3,
+      "temp_max": 65.1,
+      "temp_min": 39.9,
+      "temp_mean": 49.8,
       "precipitation": 0.0,
-      "wind_max": 10.1,
-      "solar_radiation": 12.21,
+      "wind_max": 9.7,
+      "solar_radiation": 12.81,
       "regime": "cool"
     }
   },
@@ -45,7 +49,7 @@
     "forecast": {
       "count": 1,
       "severity": "low",
-      "explanation": "With 48°F, winds up to 7 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: time of year, the 5-day peak."
+      "explanation": "With 50°F, winds up to 7 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 343,
@@ -55,17 +59,17 @@
     },
     "weather_forecast": {
       "temp_max": 53.2,
-      "temp_min": 42.4,
-      "temp_mean": 48.2,
-      "precipitation": 0.07,
-      "wind_max": 7.3,
+      "temp_min": 46.9,
+      "temp_mean": 49.8,
+      "precipitation": 0.118,
+      "wind_max": 6.8,
       "regime": "drizzle"
     }
   },
   "season": {
     "as_of_date": "2026-12-08",
     "as_of_doy": 342,
-    "cumulative_burden": 74320,
+    "cumulative_burden": 74322,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11675.2,
@@ -392,8 +396,8 @@
     },
     {
       "date": "2026-12-08",
-      "count": null,
-      "severity": null,
+      "count": 2,
+      "severity": "low",
       "predicted": 2
     }
   ],
@@ -1372,7 +1376,7 @@
     ],
     [
       342,
-      74320
+      74322
     ]
   ]
 }
