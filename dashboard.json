@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-10T01:28:44.327785-05:00",
+    "generated_at": "2026-12-10T03:43:30.167196-05:00",
     "data_status": "awaiting_observation",
     "stale_hours": 0
   },
@@ -14,7 +14,7 @@
       "count": 3,
       "severity": "low",
       "data_source": "prior_prediction",
-      "explanation": "With 48°F, winds up to 16 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and calm and accumulated heat. Working against that: time of year, the 5-day peak."
+      "explanation": "With 49°F, winds up to 17 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and calm and accumulated heat. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 344,
@@ -31,11 +31,11 @@
     },
     "weather": {
       "temp_max": 52.5,
-      "temp_min": 40.6,
-      "temp_mean": 48.4,
-      "precipitation": 0.0,
-      "wind_max": 16.4,
-      "solar_radiation": 11.02,
+      "temp_min": 41.4,
+      "temp_mean": 48.9,
+      "precipitation": 0.043,
+      "wind_max": 16.8,
+      "solar_radiation": 10.89,
       "regime": "cool"
     }
   },
@@ -45,7 +45,7 @@
     "forecast": {
       "count": 1,
       "severity": "low",
-      "explanation": "With 42°F, winds up to 16 mph, no rain. Key factors pushing counts up: late-season warmth, wind speed and how far into the season we are. Working against that: time of year, the 5-day peak."
+      "explanation": "With 40°F, winds up to 15 mph, no rain. Key factors pushing counts up: late-season warmth, temperature stability and how far into the season we are. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 345,
@@ -54,11 +54,11 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 48.0,
-      "temp_min": 36.7,
-      "temp_mean": 42.4,
+      "temp_max": 47.1,
+      "temp_min": 36.3,
+      "temp_mean": 40.5,
       "precipitation": 0.0,
-      "wind_max": 16.2,
+      "wind_max": 15.4,
       "regime": "cool"
     }
   },
