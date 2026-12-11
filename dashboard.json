@@ -1,20 +1,24 @@
 {
   "_meta": {
-    "generated_at": "2026-12-10T03:43:30.167196-05:00",
-    "data_status": "awaiting_observation",
+    "generated_at": "2026-12-10T23:23:51.649611-05:00",
+    "data_status": "observation_posted",
     "stale_hours": 0
   },
   "today": {
     "date": "2026-12-10",
     "doy": 344,
     "is_weekend": false,
-    "observation": null,
-    "observation_status": "not_posted",
-    "forecast": {
-      "count": 3,
+    "observation": {
+      "count": 1,
       "severity": "low",
-      "data_source": "prior_prediction",
-      "explanation": "With 49°F, winds up to 17 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and calm and accumulated heat. Working against that: time of year, the 5-day peak."
+      "contributors": "JUNIPER, BEECH"
+    },
+    "observation_status": "posted",
+    "forecast": {
+      "count": 4,
+      "severity": "low",
+      "data_source": "observation",
+      "explanation": "With 51°F, winds up to 19 mph, no rain. Key factors pushing counts up: yesterday being warm and calm, wind speed and accumulated heat. Working against that: time of year, the 5-day peak. The actual count came in 75% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
       "doy": 344,
@@ -30,13 +34,13 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 52.5,
-      "temp_min": 41.4,
-      "temp_mean": 48.9,
-      "precipitation": 0.043,
-      "wind_max": 16.8,
-      "solar_radiation": 10.89,
-      "regime": "cool"
+      "temp_max": 58.3,
+      "temp_min": 44.1,
+      "temp_mean": 51.4,
+      "precipitation": 0.0,
+      "wind_max": 19.3,
+      "solar_radiation": 11.57,
+      "regime": "warm_windy"
     }
   },
   "tomorrow": {
@@ -45,7 +49,7 @@
     "forecast": {
       "count": 1,
       "severity": "low",
-      "explanation": "With 40°F, winds up to 15 mph, no rain. Key factors pushing counts up: late-season warmth, temperature stability and how far into the season we are. Working against that: time of year, the 5-day peak."
+      "explanation": "With 43°F, winds up to 17 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and breezy and temperature stability. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 345,
@@ -54,18 +58,18 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 47.1,
-      "temp_min": 36.3,
-      "temp_mean": 40.5,
+      "temp_max": 50.7,
+      "temp_min": 36.5,
+      "temp_mean": 42.8,
       "precipitation": 0.0,
-      "wind_max": 15.4,
+      "wind_max": 16.9,
       "regime": "cool"
     }
   },
   "season": {
     "as_of_date": "2026-12-10",
     "as_of_doy": 344,
-    "cumulative_burden": 74328,
+    "cumulative_burden": 74329,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11676.3,
@@ -112,7 +116,7 @@
       },
       {
         "year": 2012,
-        "similarity": 0.802,
+        "similarity": 0.801,
         "remaining_extreme_days": 0,
         "last_extreme_doy": 181,
         "total_season_burden": 62018
@@ -392,9 +396,9 @@
     },
     {
       "date": "2026-12-10",
-      "count": null,
-      "severity": null,
-      "predicted": 3
+      "count": 1,
+      "severity": "low",
+      "predicted": 4
     }
   ],
   "current_year_scurve": [
@@ -1380,7 +1384,7 @@
     ],
     [
       344,
-      74328
+      74329
     ]
   ]
 }
