@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-11T03:15:30.937163-05:00",
+    "generated_at": "2026-12-11T04:59:11.480470-05:00",
     "data_status": "awaiting_observation",
     "stale_hours": 0
   },
@@ -31,11 +31,11 @@
     },
     "weather": {
       "temp_max": 50.9,
-      "temp_min": 37.9,
+      "temp_min": 37.8,
       "temp_mean": 43.5,
       "precipitation": 0.0,
       "wind_max": 15.1,
-      "solar_radiation": 12.85,
+      "solar_radiation": 12.96,
       "regime": "cool"
     }
   },
