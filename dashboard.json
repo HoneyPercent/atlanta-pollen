@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-12T03:29:19.221630-05:00",
+    "generated_at": "2026-12-12T05:25:26.772999-05:00",
     "data_status": "weekend_no_data",
     "stale_hours": 0
   },
@@ -14,7 +14,7 @@
       "count": 1,
       "severity": "low",
       "data_source": "prior_prediction",
-      "explanation": "With 43°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and yesterday's rain. Working against that: time of year, the 5-day peak."
+      "explanation": "With 43°F, winds up to 11 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and yesterday's rain. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 346,
@@ -30,12 +30,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 53.1,
-      "temp_min": 34.5,
-      "temp_mean": 43.2,
+      "temp_max": 52.9,
+      "temp_min": 33.6,
+      "temp_mean": 42.8,
       "precipitation": 0.0,
-      "wind_max": 10.4,
-      "solar_radiation": 7.88,
+      "wind_max": 10.9,
+      "solar_radiation": 7.87,
       "regime": "cool"
     }
   },
