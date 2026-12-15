@@ -1,19 +1,23 @@
 {
   "_meta": {
-    "generated_at": "2026-12-15T03:38:51.490624-05:00",
-    "data_status": "awaiting_observation",
+    "generated_at": "2026-12-15T08:03:58.490471-05:00",
+    "data_status": "observation_posted",
     "stale_hours": 0
   },
   "today": {
     "date": "2026-12-15",
     "doy": 349,
     "is_weekend": false,
-    "observation": null,
-    "observation_status": "not_posted",
+    "observation": {
+      "count": 0,
+      "severity": "low",
+      "contributors": ""
+    },
+    "observation_status": "posted",
     "forecast": {
       "count": 0,
       "severity": "low",
-      "data_source": "prior_prediction",
+      "data_source": "observation",
       "explanation": "With 42°F, winds up to 16 mph, no rain. Key factors pushing counts up: temperature stability, late-season warmth and accumulated heat. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
@@ -30,12 +34,12 @@
       "percentile_rank": 10
     },
     "weather": {
-      "temp_max": 60.1,
-      "temp_min": 32.2,
-      "temp_mean": 41.9,
+      "temp_max": 60.3,
+      "temp_min": 33.3,
+      "temp_mean": 42.4,
       "precipitation": 0.0,
-      "wind_max": 16.2,
-      "solar_radiation": 4.48,
+      "wind_max": 15.5,
+      "solar_radiation": 4.01,
       "regime": "cool"
     }
   },
@@ -392,7 +396,7 @@
     },
     {
       "date": "2026-12-15",
-      "count": null,
+      "count": 0,
       "severity": null,
       "predicted": 0
     }
