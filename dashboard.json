@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T15:16:21.445117-05:00",
+    "generated_at": "2026-12-16T18:16:42.404036-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -15,10 +15,10 @@
     },
     "observation_status": "posted",
     "forecast": {
-      "count": 0,
+      "count": 1,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 37°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and temperature stability. Working against that: yesterday's count, time of year."
+      "explanation": "With 37°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and the day-over-day trend. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 350,
@@ -34,12 +34,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 45.5,
+      "temp_max": 47.8,
       "temp_min": 30.0,
-      "temp_mean": 36.7,
+      "temp_mean": 37.2,
       "precipitation": 0.0,
       "wind_max": 9.5,
-      "solar_radiation": 12.81,
+      "solar_radiation": 12.82,
       "regime": "cool"
     }
   },
@@ -49,7 +49,7 @@
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 39°F, winds up to 14 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, how far into the season we are and the day-over-day trend. Working against that: time of year, the 5-day peak."
+      "explanation": "With 39°F, winds up to 13 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 351,
@@ -59,17 +59,17 @@
     },
     "weather_forecast": {
       "temp_max": 45.0,
-      "temp_min": 32.4,
-      "temp_mean": 39.0,
+      "temp_min": 32.9,
+      "temp_mean": 39.2,
       "precipitation": 0.055,
-      "wind_max": 13.9,
+      "wind_max": 13.2,
       "regime": "drizzle"
     }
   },
   "season": {
     "as_of_date": "2026-12-16",
     "as_of_doy": 350,
-    "cumulative_burden": 74332,
+    "cumulative_burden": 74333,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11677.7,
@@ -398,7 +398,7 @@
       "date": "2026-12-16",
       "count": 1,
       "severity": "low",
-      "predicted": 0
+      "predicted": 1
     }
   ],
   "current_year_scurve": [
@@ -1404,7 +1404,7 @@
     ],
     [
       350,
-      74332
+      74333
     ]
   ]
 }
