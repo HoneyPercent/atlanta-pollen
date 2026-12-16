@@ -1,27 +1,23 @@
 {
   "_meta": {
-    "generated_at": "2026-12-15T08:03:58.490471-05:00",
-    "data_status": "observation_posted",
+    "generated_at": "2026-12-16T00:01:32.484033-05:00",
+    "data_status": "awaiting_observation",
     "stale_hours": 0
   },
   "today": {
-    "date": "2026-12-15",
-    "doy": 349,
+    "date": "2026-12-16",
+    "doy": 350,
     "is_weekend": false,
-    "observation": {
-      "count": 0,
-      "severity": "low",
-      "contributors": ""
-    },
-    "observation_status": "posted",
+    "observation": null,
+    "observation_status": "not_posted",
     "forecast": {
       "count": 0,
       "severity": "low",
-      "data_source": "observation",
-      "explanation": "With 42°F, winds up to 16 mph, no rain. Key factors pushing counts up: temperature stability, late-season warmth and accumulated heat. Working against that: time of year, the 5-day peak."
+      "data_source": "prior_prediction",
+      "explanation": "With 36°F, winds up to 11 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and temperature stability. Working against that: yesterday's count, time of year."
     },
     "climatology": {
-      "doy": 349,
+      "doy": 350,
       "n_years": 0,
       "mean": 0,
       "median": 0,
@@ -34,41 +30,41 @@
       "percentile_rank": 10
     },
     "weather": {
-      "temp_max": 60.3,
-      "temp_min": 33.3,
-      "temp_mean": 42.4,
+      "temp_max": 43.0,
+      "temp_min": 31.3,
+      "temp_mean": 36.0,
       "precipitation": 0.0,
-      "wind_max": 15.5,
-      "solar_radiation": 4.01,
+      "wind_max": 10.7,
+      "solar_radiation": 12.85,
       "regime": "cool"
     }
   },
   "tomorrow": {
-    "date": "2026-12-16",
-    "doy": 350,
+    "date": "2026-12-17",
+    "doy": 351,
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 35°F, winds up to 14 mph, no rain. Key factors pushing counts up: late-season warmth, temperature stability and how far into the season we are. Working against that: yesterday's count, time of year."
+      "explanation": "With 40°F, winds up to 13 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: yesterday's count, time of year."
     },
     "climatology": {
-      "doy": 350,
+      "doy": 351,
       "median": 0,
       "p75": 0,
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 42.1,
-      "temp_min": 30.9,
-      "temp_mean": 35.2,
+      "temp_max": 48.4,
+      "temp_min": 33.1,
+      "temp_mean": 39.7,
       "precipitation": 0.0,
-      "wind_max": 13.7,
+      "wind_max": 12.6,
       "regime": "cool"
     }
   },
   "season": {
-    "as_of_date": "2026-12-15",
-    "as_of_doy": 349,
+    "as_of_date": "2026-12-16",
+    "as_of_doy": 350,
     "cumulative_burden": 74331,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
@@ -130,12 +126,6 @@
     }
   },
   "recent_history": [
-    {
-      "date": "2026-10-21",
-      "count": 9,
-      "severity": "low",
-      "predicted": 4
-    },
     {
       "date": "2026-10-22",
       "count": 7,
@@ -397,6 +387,12 @@
     {
       "date": "2026-12-15",
       "count": 0,
+      "severity": null,
+      "predicted": 0
+    },
+    {
+      "date": "2026-12-16",
+      "count": null,
       "severity": null,
       "predicted": 0
     }
@@ -1400,6 +1396,10 @@
     ],
     [
       349,
+      74331
+    ],
+    [
+      350,
       74331
     ]
   ]
