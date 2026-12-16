@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-16T00:01:32.484033-05:00",
+    "generated_at": "2026-12-16T02:48:46.033050-05:00",
     "data_status": "awaiting_observation",
     "stale_hours": 0
   },
@@ -30,12 +30,12 @@
       "percentile_rank": 10
     },
     "weather": {
-      "temp_max": 43.0,
+      "temp_max": 43.3,
       "temp_min": 31.3,
       "temp_mean": 36.0,
       "precipitation": 0.0,
-      "wind_max": 10.7,
-      "solar_radiation": 12.85,
+      "wind_max": 11.2,
+      "solar_radiation": 12.82,
       "regime": "cool"
     }
   },
@@ -54,7 +54,7 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 48.4,
+      "temp_max": 47.7,
       "temp_min": 33.1,
       "temp_mean": 39.7,
       "precipitation": 0.0,
