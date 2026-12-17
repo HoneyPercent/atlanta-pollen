@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-17T15:51:02.599171-05:00",
+    "generated_at": "2026-12-17T18:21:55.292634-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -34,12 +34,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 46.6,
+      "temp_max": 47.5,
       "temp_min": 31.3,
-      "temp_mean": 38.5,
+      "temp_mean": 38.3,
       "precipitation": 0.0,
       "wind_max": 8.7,
-      "solar_radiation": 5.9,
+      "solar_radiation": 5.87,
       "regime": "cool"
     }
   },
@@ -49,7 +49,7 @@
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 38°F, winds up to 7 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: time of year, the 5-day peak."
+      "explanation": "With 37°F, winds up to 7 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 352,
@@ -60,7 +60,7 @@
     "weather_forecast": {
       "temp_max": 45.3,
       "temp_min": 31.5,
-      "temp_mean": 37.6,
+      "temp_mean": 36.9,
       "precipitation": 0.0,
       "wind_max": 6.8,
       "regime": "cool"
@@ -69,7 +69,7 @@
   "season": {
     "as_of_date": "2026-12-17",
     "as_of_doy": 351,
-    "cumulative_burden": 74338,
+    "cumulative_burden": 74340,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11677.7,
@@ -1408,7 +1408,7 @@
     ],
     [
       351,
-      74338
+      74340
     ]
   ]
 }
