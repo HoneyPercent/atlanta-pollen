@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-18T15:52:02.278294-05:00",
+    "generated_at": "2026-12-18T18:23:25.021733-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -18,7 +18,7 @@
       "count": 1,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 41°F, winds up to 7 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and yesterday's rain. Working against that: time of year, the 5-day peak."
+      "explanation": "With 41°F, winds up to 5 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and yesterday's rain. Working against that: time of year, the 5-day peak."
     },
     "climatology": {
       "doy": 352,
@@ -34,12 +34,12 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 53.2,
+      "temp_max": 53.4,
       "temp_min": 31.8,
-      "temp_mean": 40.6,
+      "temp_mean": 41.2,
       "precipitation": 0.0,
-      "wind_max": 6.9,
-      "solar_radiation": 12.22,
+      "wind_max": 5.2,
+      "solar_radiation": 12.15,
       "regime": "cool"
     }
   },
@@ -59,8 +59,8 @@
     },
     "weather_forecast": {
       "temp_max": 43.9,
-      "temp_min": 30.4,
-      "temp_mean": 36.7,
+      "temp_min": 30.9,
+      "temp_mean": 37.2,
       "precipitation": 0.0,
       "wind_max": 12.6,
       "regime": "cool"
@@ -69,7 +69,7 @@
   "season": {
     "as_of_date": "2026-12-18",
     "as_of_doy": 352,
-    "cumulative_burden": 74342,
+    "cumulative_burden": 74343,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11677.7,
@@ -1412,7 +1412,7 @@
     ],
     [
       352,
-      74342
+      74343
     ]
   ]
 }
