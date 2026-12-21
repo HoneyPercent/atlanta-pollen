@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-21T15:13:45.325695-05:00",
+    "generated_at": "2026-12-21T18:19:54.771911-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -18,7 +18,7 @@
       "count": 1,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 45°F, winds up to 7 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and yesterday's rain. Working against that: time of year, the 5-day peak. The actual count came in 100% lower than predicted — possibly localized rain or wind patterns."
+      "explanation": "With 45°F, winds up to 7 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and yesterday's rain. Working against that: yesterday's count, time of year. The actual count came in 100% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
       "doy": 355,
@@ -34,12 +34,12 @@
       "percentile_rank": 10
     },
     "weather": {
-      "temp_max": 59.7,
+      "temp_max": 61.9,
       "temp_min": 32.5,
-      "temp_mean": 44.8,
+      "temp_mean": 45.3,
       "precipitation": 0.0,
       "wind_max": 7.0,
-      "solar_radiation": 12.64,
+      "solar_radiation": 12.63,
       "regime": "cool"
     }
   },
@@ -47,7 +47,7 @@
     "date": "2026-12-22",
     "doy": 356,
     "forecast": {
-      "count": 0,
+      "count": 1,
       "severity": "low",
       "explanation": "With 50°F, winds up to 15 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and wind speed. Working against that: yesterday's count, the 5-day peak."
     },
@@ -59,11 +59,11 @@
     },
     "weather_forecast": {
       "temp_max": 61.2,
-      "temp_min": 36.5,
-      "temp_mean": 49.8,
+      "temp_min": 36.7,
+      "temp_mean": 50.2,
       "precipitation": 0.0,
       "wind_max": 14.9,
-      "regime": "cool"
+      "regime": "warm_windy"
     }
   },
   "season": {
