@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-23T12:53:46.097426-05:00",
+    "generated_at": "2026-12-23T18:58:06.971584-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -18,7 +18,7 @@
       "count": 1,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 59°F, winds up to 13 mph, 1.5\" of rain. Key factors pushing counts up: accumulated heat, the warming trend and recent rainfall. Working against that: yesterday's count, the 5-day peak. The actual count came in 100% lower than predicted — possibly localized rain or wind patterns."
+      "explanation": "With 59°F, winds up to 13 mph, 1.4\" of rain. Key factors pushing counts up: accumulated heat, the warming trend and recent rainfall. Working against that: yesterday's count, the 5-day peak. The actual count came in 100% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
       "doy": 357,
@@ -34,12 +34,12 @@
       "percentile_rank": 10
     },
     "weather": {
-      "temp_max": 63.5,
+      "temp_max": 63.9,
       "temp_min": 52.3,
-      "temp_mean": 58.8,
-      "precipitation": 1.465,
-      "wind_max": 12.9,
-      "solar_radiation": 4.99,
+      "temp_mean": 59.0,
+      "precipitation": 1.394,
+      "wind_max": 12.6,
+      "solar_radiation": 3.7,
       "regime": "rainy"
     }
   },
@@ -49,7 +49,7 @@
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 40°F, winds up to 14 mph, no rain. Key factors pushing counts up: temperature stability, late-season warmth and how far into the season we are. Working against that: yesterday's count, yesterday's rain."
+      "explanation": "With 41°F, winds up to 15 mph, 0.1\" of rain. Key factors pushing counts up: temperature stability, late-season warmth and how far into the season we are. Working against that: yesterday's count, the 5-day peak."
     },
     "climatology": {
       "doy": 358,
@@ -58,12 +58,12 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 63.5,
+      "temp_max": 62.8,
       "temp_min": 31.3,
-      "temp_mean": 40.5,
-      "precipitation": 0.0,
-      "wind_max": 14.4,
-      "regime": "cool"
+      "temp_mean": 41.2,
+      "precipitation": 0.071,
+      "wind_max": 15.2,
+      "regime": "drizzle"
     }
   },
   "season": {
@@ -72,7 +72,7 @@
     "cumulative_burden": 74343,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
-    "gdd_cumulative": 11677.7,
+    "gdd_cumulative": 11686.5,
     "season_progress_pct": 100.0,
     "remaining_extreme_days": {
       "weighted_avg": 0.0,
