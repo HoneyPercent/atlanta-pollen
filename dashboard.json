@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-24T16:43:00.175228-05:00",
+    "generated_at": "2026-12-24T18:56:29.890762-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -18,7 +18,7 @@
       "count": 0,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 43°F, winds up to 14 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, temperature stability and accumulated heat. Working against that: yesterday's rain, the 5-day peak."
+      "explanation": "With 44°F, winds up to 14 mph, 0.1\" of rain. Key factors pushing counts up: late-season warmth, temperature stability and accumulated heat. Working against that: yesterday's rain, the 5-day peak."
     },
     "climatology": {
       "doy": 358,
@@ -35,11 +35,11 @@
     },
     "weather": {
       "temp_max": 63.9,
-      "temp_min": 31.3,
-      "temp_mean": 43.3,
+      "temp_min": 31.5,
+      "temp_mean": 43.5,
       "precipitation": 0.098,
       "wind_max": 14.2,
-      "solar_radiation": 4.8,
+      "solar_radiation": 4.88,
       "regime": "drizzle"
     }
   },
@@ -60,7 +60,7 @@
     "weather_forecast": {
       "temp_max": 39.9,
       "temp_min": 30.2,
-      "temp_mean": 33.6,
+      "temp_mean": 33.8,
       "precipitation": 0.0,
       "wind_max": 13.7,
       "regime": "cool"
@@ -69,7 +69,7 @@
   "season": {
     "as_of_date": "2026-12-24",
     "as_of_doy": 358,
-    "cumulative_burden": 74347,
+    "cumulative_burden": 74349,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11695.5,
@@ -1436,7 +1436,7 @@
     ],
     [
       358,
-      74347
+      74349
     ]
   ]
 }
