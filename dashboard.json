@@ -1,23 +1,23 @@
 {
   "_meta": {
-    "generated_at": "2026-12-26T11:51:02.236489-05:00",
+    "generated_at": "2026-12-27T12:22:49.717180-05:00",
     "data_status": "weekend_no_data",
     "stale_hours": 0
   },
   "today": {
-    "date": "2026-12-26",
-    "doy": 360,
+    "date": "2026-12-27",
+    "doy": 361,
     "is_weekend": true,
     "observation": null,
     "observation_status": "weekend",
     "forecast": {
-      "count": 1,
+      "count": 2,
       "severity": "low",
       "data_source": "prior_prediction",
-      "explanation": "With 37°F, winds up to 7 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and the day-over-day trend. Working against that: the 5-day peak, the day before's count."
+      "explanation": "With 43°F, winds up to 11 mph, 0.6\" of rain. Key factors pushing counts up: late-season warmth, accumulated heat and the day-over-day trend. Working against that: the 5-day peak, the day before's count."
     },
     "climatology": {
-      "doy": 360,
+      "doy": 361,
       "n_years": 0,
       "mean": 0,
       "median": 0,
@@ -30,41 +30,41 @@
       "percentile_rank": 99
     },
     "weather": {
-      "temp_max": 48.4,
-      "temp_min": 26.4,
-      "temp_mean": 37.0,
-      "precipitation": 0.0,
-      "wind_max": 6.8,
-      "solar_radiation": 12.88,
-      "regime": "cool"
+      "temp_max": 45.3,
+      "temp_min": 38.1,
+      "temp_mean": 42.6,
+      "precipitation": 0.598,
+      "wind_max": 11.2,
+      "solar_radiation": 3.3,
+      "regime": "rainy"
     }
   },
   "tomorrow": {
-    "date": "2026-12-27",
-    "doy": 361,
+    "date": "2026-12-28",
+    "doy": 362,
     "forecast": {
-      "count": 1,
+      "count": 0,
       "severity": "low",
-      "explanation": "With 38°F, winds up to 12 mph, 0.6\" of rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: the 5-day peak, yesterday's count."
+      "explanation": "With 40°F, winds up to 14 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and temperature stability. Working against that: the 5-day peak, time of year."
     },
     "climatology": {
-      "doy": 361,
+      "doy": 362,
       "median": 0,
       "p75": 0,
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 41.4,
+      "temp_max": 45.1,
       "temp_min": 34.7,
-      "temp_mean": 38.3,
-      "precipitation": 0.598,
-      "wind_max": 12.1,
-      "regime": "rainy"
+      "temp_mean": 39.6,
+      "precipitation": 0.0,
+      "wind_max": 14.2,
+      "regime": "cool"
     }
   },
   "season": {
-    "as_of_date": "2026-12-26",
-    "as_of_doy": 360,
+    "as_of_date": "2026-12-27",
+    "as_of_doy": 361,
     "cumulative_burden": 74349,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
@@ -126,12 +126,6 @@
     }
   },
   "recent_history": [
-    {
-      "date": "2026-11-05",
-      "count": 1,
-      "severity": "low",
-      "predicted": 0
-    },
     {
       "date": "2026-11-06",
       "count": 2,
@@ -395,6 +389,12 @@
       "count": null,
       "severity": null,
       "predicted": 1
+    },
+    {
+      "date": "2026-12-27",
+      "count": null,
+      "severity": null,
+      "predicted": 2
     }
   ],
   "current_year_scurve": [
@@ -1440,6 +1440,10 @@
     ],
     [
       360,
+      74349
+    ],
+    [
+      361,
       74349
     ]
   ]
