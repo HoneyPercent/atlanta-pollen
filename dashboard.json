@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-28T19:49:08.345680-05:00",
+    "generated_at": "2026-12-28T21:47:36.975575-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -36,7 +36,7 @@
     "weather": {
       "temp_max": 46.0,
       "temp_min": 34.9,
-      "temp_mean": 39.9,
+      "temp_mean": 40.1,
       "precipitation": 0.0,
       "wind_max": 14.1,
       "solar_radiation": 11.06,
@@ -49,7 +49,7 @@
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 36°F, winds up to 15 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and wind speed. Working against that: yesterday's count, the 5-day peak."
+      "explanation": "With 37°F, winds up to 15 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and wind speed. Working against that: yesterday's count, the 5-day peak."
     },
     "climatology": {
       "doy": 363,
@@ -58,11 +58,11 @@
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 41.4,
-      "temp_min": 32.0,
-      "temp_mean": 36.3,
+      "temp_max": 42.6,
+      "temp_min": 32.4,
+      "temp_mean": 36.7,
       "precipitation": 0.0,
-      "wind_max": 15.0,
+      "wind_max": 15.4,
       "regime": "cool"
     }
   },
