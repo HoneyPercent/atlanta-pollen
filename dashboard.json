@@ -1,27 +1,27 @@
 {
   "_meta": {
-    "generated_at": "2026-12-29T20:12:50.192774-05:00",
+    "generated_at": "2026-12-30T13:26:23.414939-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
   "today": {
-    "date": "2026-12-29",
-    "doy": 363,
+    "date": "2026-12-30",
+    "doy": 364,
     "is_weekend": false,
     "observation": {
-      "count": 1,
+      "count": 0,
       "severity": "low",
-      "contributors": "PINE, JUNIPER"
+      "contributors": ""
     },
     "observation_status": "posted",
     "forecast": {
       "count": 1,
       "severity": "low",
       "data_source": "observation",
-      "explanation": "With 37°F, winds up to 15 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and the day-over-day trend. Working against that: the 5-day peak, the day before's count."
+      "explanation": "With 37°F, winds up to 11 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and the day-over-day trend. Working against that: the 5-day peak, the day before's count. The actual count came in 100% lower than predicted — possibly localized rain or wind patterns."
     },
     "climatology": {
-      "doy": 363,
+      "doy": 364,
       "n_years": 0,
       "mean": 0,
       "median": 0,
@@ -31,44 +31,44 @@
       "p90": 0,
       "p95": 0,
       "max": 0,
-      "percentile_rank": 99
+      "percentile_rank": 10
     },
     "weather": {
-      "temp_max": 45.5,
-      "temp_min": 32.0,
+      "temp_max": 47.3,
+      "temp_min": 31.1,
       "temp_mean": 37.2,
       "precipitation": 0.0,
-      "wind_max": 14.7,
-      "solar_radiation": 7.97,
+      "wind_max": 11.2,
+      "solar_radiation": 12.12,
       "regime": "cool"
     }
   },
   "tomorrow": {
-    "date": "2026-12-30",
-    "doy": 364,
+    "date": "2026-12-31",
+    "doy": 365,
     "forecast": {
       "count": 0,
       "severity": "low",
-      "explanation": "With 37°F, winds up to 10 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: the 5-day peak, yesterday's count."
+      "explanation": "With 38°F, winds up to 6 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and yesterday's rain. Working against that: yesterday's count, the 5-day peak."
     },
     "climatology": {
-      "doy": 364,
+      "doy": 365,
       "median": 0,
       "p75": 0,
       "p90": 0
     },
     "weather_forecast": {
-      "temp_max": 46.4,
-      "temp_min": 31.3,
-      "temp_mean": 36.9,
+      "temp_max": 50.4,
+      "temp_min": 29.3,
+      "temp_mean": 37.9,
       "precipitation": 0.0,
-      "wind_max": 9.8,
+      "wind_max": 5.9,
       "regime": "cool"
     }
   },
   "season": {
-    "as_of_date": "2026-12-29",
-    "as_of_doy": 363,
+    "as_of_date": "2026-12-30",
+    "as_of_doy": 364,
     "cumulative_burden": 74352,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
@@ -130,12 +130,6 @@
     }
   },
   "recent_history": [
-    {
-      "date": "2026-11-10",
-      "count": 1,
-      "severity": "low",
-      "predicted": 2
-    },
     {
       "date": "2026-11-11",
       "count": 2,
@@ -398,6 +392,12 @@
       "date": "2026-12-29",
       "count": 1,
       "severity": "low",
+      "predicted": 1
+    },
+    {
+      "date": "2026-12-30",
+      "count": 0,
+      "severity": null,
       "predicted": 1
     }
   ],
@@ -1456,6 +1456,10 @@
     ],
     [
       363,
+      74352
+    ],
+    [
+      364,
       74352
     ]
   ]
