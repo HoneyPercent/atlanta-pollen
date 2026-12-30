@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "generated_at": "2026-12-29T17:30:14.667849-05:00",
+    "generated_at": "2026-12-29T20:12:50.192774-05:00",
     "data_status": "observation_posted",
     "stale_hours": 0
   },
@@ -36,10 +36,10 @@
     "weather": {
       "temp_max": 45.5,
       "temp_min": 32.0,
-      "temp_mean": 37.0,
+      "temp_mean": 37.2,
       "precipitation": 0.0,
       "wind_max": 14.7,
-      "solar_radiation": 8.13,
+      "solar_radiation": 7.97,
       "regime": "cool"
     }
   },
@@ -59,8 +59,8 @@
     },
     "weather_forecast": {
       "temp_max": 46.4,
-      "temp_min": 31.1,
-      "temp_mean": 36.7,
+      "temp_min": 31.3,
+      "temp_mean": 36.9,
       "precipitation": 0.0,
       "wind_max": 9.8,
       "regime": "cool"
@@ -69,7 +69,7 @@
   "season": {
     "as_of_date": "2026-12-29",
     "as_of_doy": 363,
-    "cumulative_burden": 74351,
+    "cumulative_burden": 74352,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
     "gdd_cumulative": 11695.5,
@@ -1456,7 +1456,7 @@
     ],
     [
       363,
-      74351
+      74352
     ]
   ]
 }
