@@ -1,70 +1,70 @@
 {
   "_meta": {
-    "generated_at": "2027-01-01T20:05:43.114574-05:00",
-    "data_status": "awaiting_observation",
+    "generated_at": "2027-01-02T12:23:51.028732-05:00",
+    "data_status": "weekend_no_data",
     "stale_hours": 0
   },
   "today": {
-    "date": "2027-01-01",
-    "doy": 1,
-    "is_weekend": false,
-    "observation": null,
-    "observation_status": "not_posted",
-    "forecast": {
-      "count": 1,
-      "severity": "low",
-      "data_source": "prior_prediction",
-      "explanation": "With 43°F, winds up to 6 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and the day-over-day trend. Working against that: the 5-day peak, the day before's count."
-    },
-    "climatology": {
-      "doy": 1,
-      "n_years": 0,
-      "mean": 0,
-      "median": 0,
-      "p10": 0,
-      "p25": 0,
-      "p75": 0,
-      "p90": 0,
-      "p95": 0,
-      "max": 0,
-      "percentile_rank": 99
-    },
-    "weather": {
-      "temp_max": 56.7,
-      "temp_min": 30.2,
-      "temp_mean": 42.8,
-      "precipitation": 0.0,
-      "wind_max": 5.6,
-      "solar_radiation": 12.93,
-      "regime": "cool"
-    }
-  },
-  "tomorrow": {
     "date": "2027-01-02",
     "doy": 2,
+    "is_weekend": true,
+    "observation": null,
+    "observation_status": "weekend",
     "forecast": {
-      "count": 1,
+      "count": 2,
       "severity": "low",
-      "explanation": "With 48°F, winds up to 8 mph, no rain. Key factors pushing counts up: late-season warmth, how far into the season we are and the warming trend. Working against that: the 5-day peak, yesterday's count."
+      "data_source": "prior_prediction",
+      "explanation": "With 54°F, winds up to 9 mph, no rain. Key factors pushing counts up: late-season warmth, accumulated heat and the warming trend. Working against that: the 5-day peak, the day before's count."
     },
     "climatology": {
       "doy": 2,
+      "n_years": 17,
+      "mean": 2,
       "median": 2,
+      "p10": 0,
+      "p25": 1,
       "p75": 4,
-      "p90": 6
+      "p90": 6,
+      "p95": 7,
+      "max": 7,
+      "percentile_rank": 50
+    },
+    "weather": {
+      "temp_max": 61.7,
+      "temp_min": 47.8,
+      "temp_mean": 53.8,
+      "precipitation": 0.0,
+      "wind_max": 8.6,
+      "solar_radiation": 9.28,
+      "regime": "warm_calm"
+    }
+  },
+  "tomorrow": {
+    "date": "2027-01-03",
+    "doy": 3,
+    "forecast": {
+      "count": 2,
+      "severity": "low",
+      "explanation": "With 47°F, winds up to 12 mph, no rain. Key factors pushing counts up: late-season warmth, yesterday being warm and calm and temperature stability. Working against that: the 5-day peak, yesterday's count."
+    },
+    "climatology": {
+      "doy": 3,
+      "median": 1,
+      "p75": 2,
+      "p90": 4
     },
     "weather_forecast": {
-      "temp_max": 56.7,
-      "temp_min": 42.3,
-      "temp_mean": 48.2,
-      "precipitation": 0.028,
-      "wind_max": 8.0,
+      "temp_max": 49.1,
+      "temp_min": 43.3,
+      "temp_mean": 46.6,
+      "precipitation": 0.0,
+      "wind_max": 11.8,
       "regime": "cool"
     }
   },
   "season": {
-    "as_of_date": "2027-01-01",
-    "as_of_doy": 1,
+    "as_of_date": "2027-01-02",
+    "as_of_doy": 2,
     "cumulative_burden": 74355,
     "extreme_days_ytd": 7,
     "high_days_ytd": 40,
@@ -126,12 +126,6 @@
     }
   },
   "recent_history": [
-    {
-      "date": "2026-11-13",
-      "count": 4,
-      "severity": "low",
-      "predicted": 2
-    },
     {
       "date": "2026-11-16",
       "count": 1,
@@ -395,11 +389,21 @@
       "count": null,
       "severity": null,
       "predicted": 1
+    },
+    {
+      "date": "2027-01-02",
+      "count": null,
+      "severity": null,
+      "predicted": 2
     }
   ],
   "current_year_scurve": [
     [
       1,
+      74355
+    ],
+    [
+      2,
       74355
     ]
   ]
